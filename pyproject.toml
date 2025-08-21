@@ -9,7 +9,8 @@ description = "A practicing project"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "Hung-Yen Chung", email = "ianchung621.email@gmail.com" }
+    { name = "Hung-Yen Chung", email = "ianchung621@gmail.com" },
+    { name = "Yu-Sheng Ho", email = "vicbear1209good@gmail.com" }
 ]
 keywords = ["statistical arbitrage"]
 classifiers = [
